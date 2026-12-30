@@ -1,0 +1,5 @@
+invoice_id,po_id,vendor_id,vendor_name,amount,currency,invoice_date
+,PO-0001,V-001,Aarav Stationery Mart,15000.00,INR,2026-11-05
+INV-BAD-02,PO-0002,V-002,Deccan Cloud Services Pvt Ltd,twelve thousand,INR,2026-11-06
+INV-BAD-03,PO-0003,V-003,Indus Packaging Co,8500.00,INR,07/11/2026
+INV-BAD-04,PO-0004,,Narmada Industrial Traders,,INR,2026-13-45
